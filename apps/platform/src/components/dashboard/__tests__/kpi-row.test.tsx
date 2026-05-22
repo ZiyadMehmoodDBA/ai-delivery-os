@@ -13,17 +13,17 @@ const kpis: DashboardKPIs = {
 describe('KPIRow', () => {
   it('renders all 4 KPI values', () => {
     render(<KPIRow kpis={kpis} />)
-    expect(screen.getByText('4')).toBeDefined()
-    expect(screen.getByText('12')).toBeDefined()
-    expect(screen.getByText('$12,400')).toBeDefined()
-    expect(screen.getByText('7')).toBeDefined()
+    expect(screen.getByText('4')).toBeInTheDocument()
+    expect(screen.getByText('12')).toBeInTheDocument()
+    expect(screen.getByText('$12,400')).toBeInTheDocument()
+    expect(screen.getByText('7')).toBeInTheDocument()
   })
 
   it('renders all 4 KPI labels', () => {
     render(<KPIRow kpis={kpis} />)
-    expect(screen.getByText('Projects Running')).toBeDefined()
-    expect(screen.getByText('Projects Delivered')).toBeDefined()
-    expect(screen.getByText('Current Cost')).toBeDefined()
-    expect(screen.getByText('Reusable Solutions Saved')).toBeDefined()
+    expect(screen.getByText('Projects Running')).toBeInTheDocument()
+    expect(screen.getByText('Projects Delivered')).toBeInTheDocument()
+    expect(screen.getByText('Current Cost')).toBeInTheDocument()
+    expect(screen.getByText('Reusable Solutions Saved')).toBeInTheDocument()
   })
 })

@@ -23,13 +23,13 @@ describe('DecisionsSection', () => {
 
   it('renders project name and description', () => {
     render(<DecisionsSection decisions={decisions} />)
-    expect(screen.getByText('Mobile App Redesign')).toBeDefined()
-    expect(screen.getByText('Review is complete — approve to start the launch.')).toBeDefined()
+    expect(screen.getByText('Mobile App Redesign')).toBeInTheDocument()
+    expect(screen.getByText('Review is complete — approve to start the launch.')).toBeInTheDocument()
   })
 
   it('renders Approve and See Details buttons', () => {
     render(<DecisionsSection decisions={decisions} />)
-    expect(screen.getByText('✅ Approve')).toBeDefined()
-    expect(screen.getByText('See Details')).toBeDefined()
+    expect(screen.getByText('✅ Approve')).toBeInTheDocument()
+    expect(screen.getByText('See Details')).toBeInTheDocument()
   })
 })

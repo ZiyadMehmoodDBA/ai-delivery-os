@@ -1,6 +1,6 @@
-import type { Stage } from '@/types'
+import type { Stage, StageStatus } from '@/types'
 
-const STAGE_STATUS_LABELS: Record<string, string> = {
+const STAGE_STATUS_LABELS: Record<StageStatus, string> = {
   done:   'Completed',
   active: 'In progress…',
   idle:   'Waiting',
