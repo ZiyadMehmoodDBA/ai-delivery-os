@@ -1,3 +1,7 @@
+// NOTE: This file is superseded by src/middleware.ts in this project's src-directory layout.
+// Next.js uses src/middleware.ts when the src/ directory is in use.
+// Keeping this file for reference only.
+
 import { auth } from '@/auth'
 
 export default auth((req) => {
