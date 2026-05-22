@@ -4,4 +4,9 @@ dist/
 .env
 .env.local
 .env.*.local
+.env.production
+.env.*.production
+.env.staging
+.env.*.staging
+.turbo/
 *.pem
