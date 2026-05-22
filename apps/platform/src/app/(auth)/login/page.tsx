@@ -7,7 +7,9 @@ function LoginForm() {
   const router = useRouter()
   const params = useSearchParams()
   const rawCallback = params.get('callbackUrl')
-  const callbackUrl = rawCallback?.startsWith('/') ? rawCallback : '/dashboard'
+  const callbackUrl = (rawCallback?.startsWith('/') && !rawCallback.startsWith('//'))
+    ? rawCallback
+    : '/dashboard'
 
   const [email, setEmail]       = useState('')
   const [password, setPassword] = useState('')

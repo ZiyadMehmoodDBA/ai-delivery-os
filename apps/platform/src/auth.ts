@@ -12,6 +12,7 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
         password: { label: 'Password', type: 'password' },
       },
       async authorize(credentials) {
+        if (process.env.NODE_ENV !== 'development') return null
         if (
           credentials?.email    === SEED_EMAIL &&
           credentials?.password === SEED_PASSWORD
