@@ -1,0 +1,37 @@
+{
+  "name": "@ai-delivery/platform",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev":   "next dev --port 3000",
+    "build": "next build",
+    "start": "next start",
+    "test":  "vitest run",
+    "lint":  "next lint"
+  },
+  "dependencies": {
+    "next":         "^15.0.0",
+    "react":        "^19.0.0",
+    "react-dom":    "^19.0.0",
+    "next-auth":    "^5.0.0-beta.25",
+    "@auth/core":   "^0.37.0",
+    "clsx":         "^2.1.1",
+    "tailwind-merge":"^2.5.2",
+    "@ai-delivery/design-system": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node":    "^20.0.0",
+    "@types/react":   "^19.0.0",
+    "typescript":     "^5.5.0",
+    "tailwindcss":    "^3.4.0",
+    "autoprefixer":   "^10.4.0",
+    "postcss":        "^8.4.0",
+    "vitest":         "^2.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "@testing-library/react": "^16.0.0",
+    "@testing-library/user-event": "^14.5.0",
+    "jsdom":          "^25.0.0",
+    "playwright":     "^1.47.0",
+    "@playwright/test": "^1.47.0"
+  }
+}
