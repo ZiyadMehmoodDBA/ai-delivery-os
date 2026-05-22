@@ -1,0 +1,12 @@
+{
+  "name": "@ai-delivery/design-system",
+  "version": "0.0.1",
+  "private": true,
+  "exports": {
+    "./tokens.css": "./tokens.css",
+    "./tailwind": "./tailwind.preset.ts"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}

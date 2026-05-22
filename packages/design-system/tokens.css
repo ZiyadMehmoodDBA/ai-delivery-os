@@ -1,0 +1,52 @@
+/* AI Delivery OS — Design Tokens */
+:root {
+  /* Backgrounds */
+  --white: #ffffff;
+  --bg: #f7f8fa;
+  --bg-hover: #f0f2f5;
+
+  /* Borders */
+  --border: #e4e6ea;
+  --border-light: #eff0f3;
+
+  /* Text */
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+  --text-muted: #9ca3af;
+
+  /* Blue */
+  --blue: #2563eb;
+  --blue-soft: #eff6ff;
+  --blue-mid: #dbeafe;
+  --blue-dark: #1e40af;
+
+  /* Green */
+  --green: #16a34a;
+  --green-soft: #f0fdf4;
+  --green-mid: #dcfce7;
+
+  /* Orange (decision/waiting) */
+  --orange: #ea580c;
+  --orange-soft: #fff7ed;
+  --orange-mid: #fed7aa;
+
+  /* Red (issue/rollback) */
+  --red: #dc2626;
+  --red-soft: #fef2f2;
+
+  /* Purple (invoice) */
+  --purple: #7c3aed;
+  --purple-soft: #faf5ff;
+  --purple-mid: #e9d5ff;
+
+  /* Layout */
+  --sidebar-w: 220px;
+  --topbar-h: 56px;
+
+  /* Shape */
+  --r: 12px;
+  --r-sm: 8px;
+
+  /* Font */
+  --font: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
