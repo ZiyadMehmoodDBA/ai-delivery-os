@@ -5,6 +5,7 @@ const config: Config = {
   presets: [designSystem as Config],
   content: [
     './src/**/*.{ts,tsx}',
+    './.next/types/**/*.ts',
   ],
 }
 
